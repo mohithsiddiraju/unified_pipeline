@@ -1,0 +1,1 @@
+def load_wav(p): return [],16000
